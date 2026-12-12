@@ -1,0 +1,21 @@
+{
+  "type": "ebwizardry:projectile",
+  "base_properties": {},
+  "chargeup": 0,
+  "cooldown": 0,
+  "cost": 2,
+  "element": "ebwizardry:ice",
+  "enabled": {
+    "book": true,
+    "commands": true,
+    "dispensers": false,
+    "looting": true,
+    "npcs": false,
+    "scroll": true,
+    "trades": true,
+    "treasure": true,
+    "wands": true
+  },
+  "spell_action": "ebwizardry:point",
+  "tier": "ebwizardry:apprentice"
+}

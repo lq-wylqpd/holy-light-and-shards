@@ -1,0 +1,53 @@
+modLoader = "javafml"
+loaderVersion = "[46,)"
+license = "MIT"
+
+[[mods]]
+modId = "focus"
+version = "1.0.0"
+displayName = "Holy Light & Shards (圣光与碎片)"
+authors = "LQ丶 (lq.wylqpd)"
+logoFile = "logo.png"
+description = '''
+Adds two custom 3D-VFX spells — Holy Light Descent and Memory Glass Shard — along with an optional Spellcasting Focus item.
+- Holy Light Descent: sky-piercing golden pillar with wall-piercing, overhang-locking, cliff-safe ground aim and fragile-block clearing.
+- Memory Glass Shard: hold-to-channel faceted prismatic crystal shards (inspired by rhythm-game glass-shard aesthetics) with smooth crosshair guidance and full arrow-parity interactions (End Crystals, Ender Dragon, Target Blocks, Wooden Buttons, Pressure Plates, Tripwires).
+
+Set enableFocusItem = false in config/focus-common.toml to run purely as an Electroblob's Wizardry Redux spell addon.
+Includes native Yes Steve Model (YSM) 3.0 Molang queries (focus.*) for bare-hand casting animations and full Iris/Oculus shader compatibility.
+'''
+
+[[dependencies.focus]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.focus]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.20.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.focus]]
+modId = "ebwizardry"
+mandatory = false
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.focus]]
+modId = "ysm"
+mandatory = false
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.focus]]
+modId = "yes_steve_model"
+mandatory = false
+versionRange = "[2.6.0,)"
+ordering = "AFTER"
+side = "CLIENT"

@@ -1,0 +1,56 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev.legacyforge' version '2.0.78'
+}
+
+group = 'com.clothlife.focus'
+version = '1.0.0'
+
+base {
+    archivesName = 'holy-light-and-shards'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.minecraftforge.net/' }
+}
+
+legacyForge {
+    version = '1.20.1-47.2.0'
+}
+
+// Compile-only optional integration jars (drop into ./libs/ or pass -PlibsDir=/path/to/mods)
+def extraLibsDir = findProperty('libsDir') ? file(findProperty('libsDir')) : file('libs')
+def wizardryJars = extraLibsDir.exists() ? fileTree(dir: extraLibsDir, include: ['*wizardry*.jar']) : files()
+def ysmJars = extraLibsDir.exists() ? fileTree(dir: extraLibsDir, include: ['ysm-3.0*.jar']) : files()
+
+dependencies {
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+    compileOnly wizardryJars
+    compileOnly ysmJars
+    annotationProcessor ysmJars
+}
+
+mixin {
+    add sourceSets.main, 'focus-refmap.json'
+    config 'focus.mixins.json'
+}
+
+tasks.named('jar', Jar) {
+    manifest.attributes(
+        'MixinConfigs': 'focus.mixins.json',
+        'Implementation-Title': 'Holy Light & Shards',
+        'Implementation-Version': project.version,
+        'Implementation-Vendor': 'LQ丶 (lq.wylqpd)'
+    )
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

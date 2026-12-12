@@ -1,0 +1,21 @@
+{
+  "type": "ebwizardry:attack",
+  "base_properties": {},
+  "chargeup": 18,
+  "cooldown": 30,
+  "cost": 25,
+  "element": "ebwizardry:healing",
+  "enabled": {
+    "book": true,
+    "commands": true,
+    "dispensers": false,
+    "looting": true,
+    "npcs": false,
+    "scroll": true,
+    "trades": true,
+    "treasure": true,
+    "wands": true
+  },
+  "spell_action": "ebwizardry:point_down",
+  "tier": "ebwizardry:advanced"
+}

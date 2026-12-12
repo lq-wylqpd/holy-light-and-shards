@@ -1,0 +1,24 @@
+# Gradle & build outputs
+.gradle/
+build/
+run/
+out/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local compile-only third-party mod jars (keep libs/README.txt)
+libs/*.jar

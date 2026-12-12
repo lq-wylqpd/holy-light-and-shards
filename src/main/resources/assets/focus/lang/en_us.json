@@ -1,0 +1,14 @@
+{
+  "item.focus.focus": "Focus",
+  "key.categories.focus": "Focus Magic",
+  "key.focus.next_spell": "Next Spell",
+  "key.focus.prev_spell": "Previous Spell",
+  "spell.focus.holy_light": "Holy Light Descent",
+  "spell.focus.holy_light.desc": "Hold to freely aim a grounded sacred circle through vertical walls or onto overhead platform tops within horizontal range (no auto-snap); release to call down a sky-piercing pillar of golden light dealing 12 knockback-free magic damage and clearing fragile blocks.",
+  "spell.focus.glass_shard": "Memory Glass Shard",
+  "spell.focus.glass_shard.desc": "Hold to continuously conjure faceted memory glass shards around you at minimal mana cost (release to stop); airborne shards dynamically track your live crosshair target.",
+  "tooltip.focus.current_spell": "Current Spell: %s",
+  "tooltip.focus.switch_hint": "Press N / B or Shift + Scroll to switch spells",
+  "tooltip.focus.disabled": "Focus item is disabled in config/focus-common.toml",
+  "message.focus.low_mana": "Insufficient mana (requires %s)"
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ebwizardry"
+    }
+  ],
+  "pattern": [
+    " G ",
+    "CBC",
+    " G "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:book"
+    },
+    "C": {
+      "item": "ebwizardry:magic_crystal"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    }
+  },
+  "result": {
+    "item": "ebwizardry:spell_book",
+    "nbt": {
+      "Spell": "focus:glass_shard"
+    }
+  },
+  "show_notification": true
+}

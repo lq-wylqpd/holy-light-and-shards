@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "refmap": "focus-refmap.json",
+  "package": "com.clothlife.focus.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "EntityStepSoundMixin"
+  ],
+  "client": [
+    "GameRendererBobMixin",
+    "PlayerRendererOffsetMixin",
+    "PlayerBobMixin",
+    "CameraSetupMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

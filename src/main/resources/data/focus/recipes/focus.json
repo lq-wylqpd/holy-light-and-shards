@@ -1,0 +1,9 @@
+{
+  "type": "focus:crafting_focus",
+  "ingredients": [
+    { "item": "minecraft:stick" },
+    { "item": "minecraft:amethyst_shard" },
+    { "item": "minecraft:string" }
+  ],
+  "result": { "item": "focus:focus", "count": 1 }
+}

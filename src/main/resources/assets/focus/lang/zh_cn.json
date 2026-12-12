@@ -1,0 +1,14 @@
+{
+  "item.focus.focus": "法器",
+  "key.categories.focus": "法器魔法",
+  "key.focus.next_spell": "下一个法术",
+  "key.focus.prev_spell": "上一个法术",
+  "spell.focus.holy_light": "圣光降临",
+  "spell.focus.holy_light.desc": "长按蓄力即可隔墙并在水平距离内无吸附自由预瞄地面或上方平台上表面，松手降下直冲云霄的金色圣光柱，造成超高判定 12 点无击退魔法伤害并清除脆弱杂物。",
+  "spell.focus.glass_shard": "记忆碎片",
+  "spell.focus.glass_shard.desc": "长按以极低蓝耗在周身无遮挡处持续凝结棱面记忆玻璃碎片，松手即停；碎片在飞行中会实时追踪准星指向的方块表面或生物。",
+  "tooltip.focus.current_spell": "当前法术：%s",
+  "tooltip.focus.switch_hint": "按 N / B 或潜行+滚轮切换法术",
+  "tooltip.focus.disabled": "法器功能已在配置 (focus-common.toml) 中关闭",
+  "message.focus.low_mana": "法力不足（需要 %s）"
+}
