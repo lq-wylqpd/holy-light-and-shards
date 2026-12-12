@@ -13,22 +13,17 @@
 ## 核心特性 / Key Features
 
 ### 1. 圣光降临 (`focus:holy_light`)
-- **自由无吸附地面预瞄**：长按右键持续蓄力，地面实时生成双层逆旋神圣法阵与 190 格贯天导引光束，严格跟随准星连续落点（无实体/方块中心吸附）。
-- **智能空间落点**：
-  - **纯水平 2D 距离限制（30 格，不计 Y 轴高度）**：即使身处高空 100+ 格俯瞰，依然平滑可控；
-  - **穿透薄墙（≤ 4 格）**：可隔着室内外墙面精准落点；
-  - **仰视底面自动锁定上表面**：站在悬空平台、廊桥或屋檐下方仰视底面时，自动锁定该平台正上方的暴露表面；
-  - **悬崖陡壁防回跳**：面对深厚实心山体/悬崖时稳定锚定崖底，上下移动镜头全程单调连贯、绝不跳回远处。
-- **贯天 3D 体积光柱**：松手释放 210 格高多层菲涅尔柔光柱、圣殿光束、螺旋光带、4 层浮空天使光环与 64 颗星钻微粒（全程采用光影安全 `RenderType`，在 Iris / Oculus + VanillaPlus 等光影下泛光自然、无黑块或裁切）。
-- **超高柱形伤害与清理**：对目标上方 `180+` 格高度范围内生物造成 `12` 点无击退魔法伤害（可命中空中飞行目标），并自动清除半径 3 格内可被水流冲毁的脆弱杂物（草、花、火把、红石、铁轨、地毯、蛛网、薄雪等），严格保护箱子、门、灯笼、楼梯与实体建筑方块。
+- **自由地面预瞄**：长按右键持续蓄力，地面实时生成双层神圣法阵与贯天导引光束，支持水平 30 格范围（不计高度轴）的隔墙与多地形落点。
+- **贯天 3D 体积光柱**：松手释放 210 格高多层柔和体积光柱、圣殿光束、螺旋光带、浮空光环与星钻微粒。
+- **超高柱形伤害与清理**：对光柱范围内生物造成 `12` 点无击退魔法伤害（覆盖空中目标），并自动清除半径 3 格内可被水流冲毁的脆弱杂物（草、花、火把、红石、铁轨、地毯、蛛网、薄雪等），保护箱子、门、灯笼、楼梯与实体建筑方块。
 
 ### 2. 记忆碎片 (`focus:glass_shard`)
-- **长按持续引导，松手即停**：极低蓝耗（法器仅 `1 MP / 发`、无冷却条闪烁），在玩家周身无遮挡处持续凝结 4 种形态的 **3D 棱面水晶玻璃碎片**（灵感源自音游结晶碎片视觉美学），附带平滑发光丝带尾迹与 3D 晶体碎裂动画。
-- **平滑准星导引（防绕圈防乱飞）**：飞行中以球面插值平滑追踪准星指向的实体或方块；瞄准空域时自动沿视线前方动态牵引，并在目标甩至后方或过冲时平滑释锁，杜绝空中乱飞与死循环绕圈。
-- **完整箭矢级交互**：可打碎/引爆 **末地水晶**、追踪并伤害 **末影龙** 及多部件 Boss、激活 **标靶方块 / 钟 / 紫颂花 / 木质按钮 / 木质与测重压力板 / 绊线**（严格不触发石质压力板）、穿过火焰/岩浆后引燃 **TNT / 营火 / 蜡烛**，并可反弹 **恶魂火球**、摧毁潜影弹与盔甲架/展示框。
+- **长按持续引导，松手即停**：极低蓝耗（`1 MP / 发`），在玩家周身无遮挡处持续凝结 4 种形态的 **3D 棱面水晶玻璃碎片**，附带发光尾迹与 3D 碎裂动画。
+- **准星导引**：飞行中平滑追踪准星指向的实体或方块，随准星移动改变目标方向。
+- **箭矢级交互**：可击碎 **末地水晶**、伤害 **末影龙** 及多部件 Boss、激活 **标靶方块 / 钟 / 紫颂花 / 木质按钮 / 木质与测重压力板 / 绊线**、穿过火焰/岩浆后引燃 **TNT / 营火 / 蜡烛**，并可反弹 **恶魂火球**。
 
 ### 3. 法器 (`focus:focus`) 与纯净法术附属开关
-- **独立模式**（未安装巫术学）：完整内置与巫术学一致的左下角法术 HUD（含独立蓝宝石法力条 + 冷却条 + 准星蓄力槽）、`N / B` 与 `Shift + 滚轮` 切换法术。
+- **独立模式**（未安装巫术学）：内置参照巫术学交互逻辑设计的原创左下角法术 HUD（含蓝宝石法力条 + 冷却条 + 准星蓄力槽），支持 `N / B` 与 `Shift + 滚轮` 切换法术。
 - **巫术学联动模式**（已安装 `Electroblob's Wizardry Redux`）：法器自动升级为大师级法杖并预装「记忆碎片」与「圣光降临」；两个法术同时注册为正式巫术学法术，自带法术书、生存合成配方、战利品与村民交易。
 - **仅作为巫术学法术附属使用**：在 `config/focus-common.toml` 中设置 `enableFocusItem = false`（兼容 `Configured` 游戏内可视化配置），即可隐藏并禁用 `focus:focus` 物品、合成配方、独立 HUD/法力与浮空音效干预，**仅保留两大法术、法术书、3D 特效与 YSM 3.0 裸手施法联动**！
 
@@ -65,7 +60,7 @@ firstPersonCameraOffsetY = -0.22
 - **可选联动**：
   - **Electroblob's Wizardry Redux** (`ebwizardry`)：完整注册 `focus:holy_light` 与 `focus:glass_shard` 法术、法术书与法杖支持。
   - **Yes Steve Model (YSM) 3.0** (`ysm`)：内置 `FocusYsm3Component.bin`，提供 `focus.is_caster`、`focus.is_offhand_caster`、`focus.is_wand`、`focus.is_scroll`、`focus.cast_phase`、`focus.cast_action`、`focus.cast_hand`、`focus.style` Molang 查询，适配支持裸手施法的 YSM 3.0 模型（如 **光 Zero / Hikari Zero**）。
-  - **Iris / Oculus 光影**：所有 3D 法术特效均经过 `VanillaPlus` 等光影管线验证，正常发光且不发黑。
+  - **光影测试说明**：仅在 **Oculus + VanillaPlus** 光影下实测正常，未测试其他光影加载器或其他光影包。
 
 ---
 
@@ -106,7 +101,9 @@ Works both **standalone** and with **Electroblob's Wizardry Redux**. Set `enable
 
 ## 免责声明与维护说明 / Disclaimer & Maintenance
 
+- **Vibe Coding 说明**：本项目为 **Vibe Coding（AI 辅助编程）** 产物，作者本人编程能力相当有限。
+- **光影测试范围**：仅在 **Oculus + VanillaPlus** 光影下实测，未测试其他光影加载器或其他光影包。
 - **免责声明**：本作品按「现状（AS IS）」免费开源提供，安装或更新前请务必备份游戏存档；作者不对因版本冲突、模组组合或使用本作品造成的任何存档损坏或其他损失承担责任。
 - **维护说明**：本项目为个人兴趣作品，**随缘维护**，不保证回复或修复所有 Issue，也不承诺跟进后续 Minecraft / Forge / 联动模组版本迁移；欢迎在遵守 MIT 许可协议的前提下自行 Fork 修改或移植。
 
-*Disclaimer & Maintenance: Provided "AS IS" under the MIT License — please back up your worlds before installing. This is a casual personal hobby project maintained on a best-effort basis with no guarantee of ongoing updates or future version ports; forks and PRs are welcome under the license.*
+*Disclaimer & Maintenance: This project was built via **vibe coding** (AI-assisted development); the author's own programming skills are quite limited. Tested only with **Oculus + VanillaPlus** shaders — other shader loaders and shader packs are untested. Provided "AS IS" under the MIT License; maintained casually on a best-effort basis with no guarantee of future version ports.*
