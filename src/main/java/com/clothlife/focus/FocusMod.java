@@ -104,6 +104,12 @@ public final class FocusMod {
             if (event.getEntity() instanceof ServerPlayer player) {
                 if (!isWizardryLoaded() && FocusConfig.isFocusItemEnabled()) FocusMana.sync(player);
                 FocusStyles.sync(player);
+                var data = player.getPersistentData();
+                if (!data.getBoolean("focus_free_notice_shown")) {
+                    data.putBoolean("focus_free_notice_shown", true);
+                    player.sendSystemMessage(net.minecraft.network.chat.Component.literal(
+                            "§e[圣光与碎片] §f免费开源作品（作者 §bLQ丶§f · github.com/lq-wylqpd）。花钱买的就是被倒卖狗坑了，别犹豫立刻去申请退款并差评！"));
+                }
             }
         });
         MinecraftForge.EVENT_BUS.addListener((PlayerEvent.Clone event) ->
